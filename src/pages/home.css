@@ -1,0 +1,83 @@
+
+
+.input {
+    padding: 10px;
+    border: 1px solid #60b2f5bc;   /* normal border */
+    border-radius: 6px 0 0 6px;       /* rounded corners */
+    font-size: 16px;
+    background-color:#ffff;
+    color: black;
+    gap:0;
+    width: 100%;
+    max-width: 420px;
+  }
+  .searching{
+    margin-bottom: 5rem;
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .input:focus {
+    outline: none;             /* removes blue outline */
+    border: 2px solid #60b2f5bc; /* custom border when focused */
+    box-shadow: 0 0 5px #56b1fcbc; /* optional glow */
+  }
+.btn-search{
+    margin-left: 0px;
+    padding: 11px 15px;
+    background-color: #60b2f5bc;
+    color: white;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    transition: 0.2s;
+    border:1px #ffff;
+}
+.btn-search:hover{
+  background-color: #ffff;
+  color:#60b2f5bc ;
+}
+
+/* Layout: input on top, temperature left, cities right */
+.home-content{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.display-center{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #f0f4f8;
+  padding-top: 10px;
+}
+
+/* theme styles removed */
+
+.cards-below{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Optional: make grid responsive */
+@media (max-width: 900px){
+  .display-center{ position: static; }
+}
+
+/* Arrange weather cards in a nice responsive grid */
+.weather_grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  justify-items: center; /* center cards in their grid cells */
+  max-width: 1200px; /* constrain total width */
+  margin: 0 auto; /* center the grid within the page */
+}

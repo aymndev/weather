@@ -1,0 +1,74 @@
+.card-weather {
+    width: 100%;
+    max-width: 340px;
+    margin: 0;            /* handled by grid */
+    padding: 16px;
+    border-radius: 16px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.2); /* translucent white */
+    backdrop-filter: blur(10px) saturate(120%);
+    -webkit-backdrop-filter: blur(10px) saturate(120%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.weather-o h2{
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.temp-now{
+    font-size: 32px;
+    font-weight: 700;
+    margin: 4px 0 12px;
+}
+
+.weather-icon-description{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.weather-details p{
+    margin: 4px 0;
+}
+
+.card-actions{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.btn{
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.25);
+    color: #0f172a;
+    cursor: pointer;
+    transition: transform .15s ease, background .2s ease;
+}
+
+.btn:hover{ transform: translateY(-1px); }
+
+.btn-delete{ color: #b91c1c; border-color: rgba(185,28,28,0.35); }
+.btn-toggle{ color: #0ea5e9; border-color: rgba(14,165,233,0.35); }
+
+.mini-graph{
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(4px, 1fr);
+    align-items: end;
+    gap: 3px;
+    height: 48px;
+    margin: 10px 0 6px;
+}
+
+.mini-graph .bar{
+    width: 8px;
+    background: linear-gradient(180deg, rgba(14,165,233,0.8), rgba(14,165,233,0.2));
+    border-radius: 4px;
+}

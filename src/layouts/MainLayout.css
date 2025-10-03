@@ -1,0 +1,14 @@
+.main-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content-area {
+    flex-grow: 1;
+    padding: 20px;
+    /* Adjust padding-top based on the height of your top sidebar */
+    padding-top: 60px; /* Assuming a sidebar height of around 60px */
+    max-width: 1200px;
+    margin: 0 auto; /* center horizontally */
+}
